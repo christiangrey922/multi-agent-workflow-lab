@@ -1,0 +1,23 @@
+id: floo
+transport: streamable_http
+url: https://api.getfloo.com/mcp
+env:
+  FLOO_KEY: ${FLOO_KEY}
+permissions: [network.read, network.write]
+trusted: false
+allowedTools:
+  [
+    list_orgs,
+    list_apps,
+    plan_deploy,
+    create_app,
+    get_app_status,
+    list_deploys,
+    get_deploy,
+    get_logs,
+  ]
+timeoutMs: 30000
+metadata:
+  purpose: "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP."
+  auth: "Set FLOO_KEY to a Floo API key and send it as an Authorization Bearer header, or sign in with OAuth. See docs/mcp.md."
+  docs: https://getfloo.com/docs/guides/mcp
